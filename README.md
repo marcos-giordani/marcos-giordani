@@ -2,7 +2,7 @@
 
 Gerente de Qualidade (QA) na **SGBr Sistemas**, em Concórdia, SC.
 
-Lidero as equipes de qualidade **Web** e **Desktop**, com 14 pessoas.
+Lidero as equipes de qualidade **Web** e **Desktop**.
 
 ## Áreas de atuação
 - Qualidade de software e UX
